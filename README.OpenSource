@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "fasthttprouter",
+        "License": " 原作者自定义开源协议 ",
+        "License File": " BSD-3-Clause license ",
+        "Version Number": "  ",
+        "Owner": "Julien Schmidt"
+        "Upstream URL": "https://github.com/julienschmidt/httprouter",
+        "Description": " HttpRouter is a lightweight high performance HTTP request router (also called multiplexer or just mux for short) for Go. "
+    }
+]
