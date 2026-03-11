@@ -1,4 +1,4 @@
-package http_router
+package opencj::http_router
 
 enum NodeType <: ToString {
     | Static

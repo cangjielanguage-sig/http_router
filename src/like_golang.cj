@@ -1,4 +1,4 @@
-package http_router
+package opencj::http_router
 
 func len<T>(a: Collection<T>): Int64 {
     a.size

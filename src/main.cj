@@ -1,27 +1,27 @@
-package http_router
+package opencj::http_router
 
 import std.collection.*
 
-main(): Int64 {
-    let rootMap = HashMap<HttpMethod, Node<DefaultHandler>>()
+// main(): Int64 {
+//     let rootMap = HashMap<HttpMethod, Node<DefaultHandler>>()
 
-    registerHandler(rootMap, HttpMethod.GET, "/", index)
-    registerHandler(rootMap, HttpMethod.GET, "/readme", readme)
-    registerHandler(rootMap, HttpMethod.POST, "/hello/:name", hello)
-    registerHandler(rootMap, HttpMethod.POST, "/file/upload/image", upload)
+//     registerHandler(rootMap, HttpMethod.GET, "/", index)
+//     registerHandler(rootMap, HttpMethod.GET, "/readme", readme)
+//     registerHandler(rootMap, HttpMethod.POST, "/hello/:name", hello)
+//     registerHandler(rootMap, HttpMethod.POST, "/file/upload/image", upload)
 
-    for ((m, r) in rootMap) {
-        println("=== ${m} ===")
-        dump(r)
-    }
+//     for ((m, r) in rootMap) {
+//         println("=== ${m} ===")
+//         dump(r)
+//     }
 
-    getHandler(rootMap, HttpMethod.GET, "/")?()
-    getHandler(rootMap, HttpMethod.GET, "/readme")?()
-    getHandler(rootMap, HttpMethod.POST, "/hello/changeden")?()
-    getHandler(rootMap, HttpMethod.POST, "/file/upload/image")?()
+//     getHandler(rootMap, HttpMethod.GET, "/")?()
+//     getHandler(rootMap, HttpMethod.GET, "/readme")?()
+//     getHandler(rootMap, HttpMethod.POST, "/hello/changeden")?()
+//     getHandler(rootMap, HttpMethod.POST, "/file/upload/image")?()
 
-    return 0
-}
+//     return 0
+// }
 
 enum HttpMethod <: Hashable & Equatable<HttpMethod> & ToString {
     | GET

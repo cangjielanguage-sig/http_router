@@ -1,4 +1,4 @@
-package http_router
+package opencj::http_router
 
 func min(a: Int64, b: Int64): Int64 {
     if (a <= b) {

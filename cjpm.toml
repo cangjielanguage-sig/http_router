@@ -1,14 +1,18 @@
 [dependencies]
 
 [package]
-  cjc-version = "1.0.0"
+  cjc-version = "1.1.0"
   compile-option = ""
+  organization = "opencj"
   description = "restful路径解析工具"
   link-option = ""
   name = "http_router"
-  output-type = "executable"
+  output-type = "static"
   override-compile-option = ""
   src-dir = ""
   target-dir = ""
   version = "0.1.1"
-  package-configuration = {}
+  authors = ["changeden"]
+  tag = ["cangjie", "http"]
+  category = ["Network"]
+  include = ["src", "testdata", "cjpm.toml", "README.md", "LICENSE"]

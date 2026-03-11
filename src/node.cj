@@ -1,4 +1,4 @@
-package http_router
+package opencj::http_router
 
 public class Node<T> {
     var path: String = ""
